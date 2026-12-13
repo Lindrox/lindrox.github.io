@@ -1,0 +1,135 @@
+:root {
+  --ink: #17212b;
+  --muted: #5d6875;
+  --accent: #00356b;
+  --paper: #fbfaf7;
+  --line: #dfe4e8;
+  --display-serif: "Times New Roman", Times, "Nimbus Roman No9 L", serif;
+}
+
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 1.03rem;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar-title {
+  color: var(--accent);
+  font-family: var(--display-serif);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+  padding: 5rem 0 4rem;
+}
+
+.hero h1 {
+  color: var(--accent);
+  font-family: var(--display-serif);
+  font-weight: 400;
+  font-size: clamp(3rem, 7vw, 5.35rem);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  margin-bottom: 1.2rem;
+}
+
+.hero-copy p {
+  color: var(--muted);
+  max-width: 46rem;
+  font-size: 1.15rem;
+}
+
+.portrait-frame {
+  border: 1px solid var(--line);
+  background: #e8e1d9;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(23, 33, 43, 0.12);
+}
+
+.portrait-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+h2, h3 {
+  color: var(--accent);
+  font-family: var(--display-serif);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+h1.title {
+  color: var(--accent);
+  font-family: var(--display-serif);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.research-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  padding: 1.4rem 1.6rem;
+  margin: 1rem 0 2rem;
+  box-shadow: 0 5px 18px rgba(23, 33, 43, 0.04);
+}
+
+.notice {
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  margin-top: 3rem;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+
+.comparison-option {
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 1.25rem;
+  box-shadow: 0 8px 24px rgba(23, 33, 43, 0.08);
+}
+
+.comparison-option img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 34%;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-top: 3rem;
+  }
+
+  .portrait-frame {
+    width: min(100%, 32rem);
+    justify-self: center;
+    grid-row: 1;
+  }
+
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+}
