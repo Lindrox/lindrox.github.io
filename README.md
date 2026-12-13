@@ -1,2 +1,5 @@
-# lindrox.github.io
-Personal academic website of Kangchen Guo
+# Kangchen Guo
+
+Personal academic website of Kangchen Guo.
+
+https://lindrox.github.io/
